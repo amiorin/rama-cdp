@@ -1,0 +1,2 @@
+{:io.pedestal.telemetry.metric-source amiorin.rama-cdp.telemetry-test-init/metric-source
+ :io.pedestal.telemetry.tracing-source amiorin.rama-cdp.telemetry-test-init/tracing-source}
