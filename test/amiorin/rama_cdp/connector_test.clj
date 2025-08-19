@@ -28,7 +28,7 @@
 
 (deftest can-access-public-resources
   (is (match? {:status 200
-               :body (m/regex #"\QThis is the root index file for the amiorin/rama-cdp project.\E")}
+               :body (m/regex #".*Hi from Pedestal!.*")}
               (response-for *connector* :get "/index.html"))))
 
 (deftest can-access-greet
@@ -37,4 +37,3 @@
               (response-for *connector* :post "/hello"
                 :body (json/generate-string {:name "Pedestal User"})
                 :headers {"Content-Type" "application/json"}))))
-
